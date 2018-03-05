@@ -1,4 +1,4 @@
-`var selectCard = document.querySelectorAll('[data-select-card]');
+```var selectCard = document.querySelectorAll('[data-select-card]');
 
 selectCard.forEach(function (currentCard) {
     currentCard.addEventListener('click', function (e) {
@@ -34,4 +34,4 @@ var getSiblings = function (element) {
 
 var selectInput = function (x) {
     x.checked = true;
-};`
+};```
